@@ -1,9 +1,11 @@
-# BARISCELIK · FAZ 02.2 Revizyon 2
+# BARISCELIK · FAZ 02 Final müşteri önizlemesi
 
-Bu paket, gerçek `prototypes/faz-02` karşılaştırma merkezinin GitHub Pages alt dizini için hazırlanmış kopyasıdır. `index.html` dört adayı, gerçek masaüstü/mobil önizleme görsellerini ve yerel detay sayfalarına “Tam ekran incele” bağlantılarını sunar.
+Bu yerel paket beş aday ailesini içerir: A Ivory Medical, B Champagne Aesthetic, C Signature Luxury, D Champagne Signature ve E Cinematic Premium Medical V7.3 Final.
 
-Paket noindex/nofollow, `robots.txt`, `.nojekyll` ve `connect-src 'none'` CSP kullanır. Harici istek, takip, form gönderimi ve iframe yoktur. Gerçek sosyal profil ve iletişim akışları dış yayın onayı beklediği için bu paketin dış yayın öncesi ayrıca denetlenmesi gerekir.
+Paket `noindex,nofollow`, `.nojekyll`, `robots.txt` ve yerel kaynaklı CSP kullanır. Karşılaştırma merkezi iframe kullanmaz; tam ekran inceleme adayın yerel detay sayfasını yeni sekmede açar. Böylece müşteri önizlemesinde tek etkin dikey scroll alanı doğrudan aday sayfasının kendi native scroll alanıdır.
 
 Yerel test: `python -m http.server 3154 --bind 127.0.0.1 --directory preview-export`
 
-Gerçek portre, logo, ekran görüntüleri, klinik fotoğrafı, sertifika ve HealthTürkiye görselleri izin riski nedeniyle paketlenen içeriklerdir; kamuya açık yayından önce hak ve hekim/proje sahibi onayı gerekir. Hasta verisi veya öncesi/sonrası materyali içermez.
+Değerlendirme notu alanı yalnızca kullanıcının metnini yerel olarak panoya kopyalar; herhangi bir form gönderimi, harici istek veya veri toplama yoktur.
+
+Gerçek portre, model, klinik ve yetki belgesi görselleri paket içindedir. Kamuya açık GitHub Pages yayını öncesinde görsel hakları, hekim/proje sahibi onayı ve hukuki içerik onayı ayrıca alınmalıdır. Noindex erişim kontrolü değildir. Hasta verisi veya öncesi/sonrası materyali içermez.
