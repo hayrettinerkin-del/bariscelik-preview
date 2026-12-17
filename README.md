@@ -1,11 +1,9 @@
-# BARISCELIK · FAZ 02 Final müşteri önizlemesi
+# BARISCELIK · Final müşteri sunumu
 
-Bu yerel paket beş aday ailesini içerir: A Ivory Medical, B Champagne Aesthetic, C Signature Luxury, D Champagne Signature ve E Cinematic Premium Medical V7.3 Final.
-
-Paket `noindex,nofollow`, `.nojekyll`, `robots.txt` ve yerel kaynaklı CSP kullanır. Karşılaştırma merkezi iframe kullanmaz; tam ekran inceleme adayın yerel detay sayfasını yeni sekmede açar. Böylece müşteri önizlemesinde tek etkin dikey scroll alanı doğrudan aday sayfasının kendi native scroll alanıdır.
+Bu yerel paket yalnızca **Cinematic Premium Medical** tasarımını içerir. Sunulan prototip `premium-medical-v7.3/` klasöründeki V7.3 Final sürümüdür.
 
 Yerel test: `python -m http.server 3154 --bind 127.0.0.1 --directory preview-export`
 
-Değerlendirme notu alanı yalnızca kullanıcının metnini yerel olarak panoya kopyalar; herhangi bir form gönderimi, harici istek veya veri toplama yoktur.
+Paket `noindex,nofollow`, `.nojekyll`, `robots.txt` ve yerel kaynaklı CSP kullanır. Değerlendirme notu alanı yalnızca yerel panoya kopyalar; form gönderimi, harici istek veya veri toplama yoktur.
 
-Gerçek portre, model, klinik ve yetki belgesi görselleri paket içindedir. Kamuya açık GitHub Pages yayını öncesinde görsel hakları, hekim/proje sahibi onayı ve hukuki içerik onayı ayrıca alınmalıdır. Noindex erişim kontrolü değildir. Hasta verisi veya öncesi/sonrası materyali içermez.
+Gerçek portre, model, klinik ve yetki belgesi görselleri için kamuya açık yayın öncesi hak, hekim, hukuk ve proje sahibi onayı gerekir. Noindex erişim kontrolü değildir. Hasta verisi veya öncesi/sonrası materyali içermez.

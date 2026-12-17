@@ -1,0 +1,2 @@
+document.querySelector('.preview-notice')?.setAttribute('role','region');
+document.querySelectorAll('[data-image]').forEach(button=>button.addEventListener('click',()=>{const image=document.querySelector('#design-preview');image.src=button.dataset.image;image.alt=button.textContent+' görünümü';document.querySelectorAll('[aria-pressed]').forEach(choice=>choice.setAttribute('aria-pressed',String(choice===button)))}));
